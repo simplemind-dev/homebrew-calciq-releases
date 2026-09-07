@@ -2,9 +2,9 @@
 class Calciq < Formula
   desc "Terminal-native calculator (calciq CLI)"
   homepage "https://www.simplemind.dev/calciq"
-  version "3.0.3"
+  version "3.1.1"
   url "https://github.com/sqlaide/homebrew-calciq-releases/releases/download/v#{version}/calciq-macos-arm64.tar.gz"
-  sha256 "c0eb6b5935a8768ab1b73d609d1197b51f8abee1e7e60eb2d49a12550b9797ad"
+  sha256 "68e3aa788ffc85375c1a7b1801410e44b4597fa14076b476c50afe865d1acfc0"
 
   depends_on :macos
 
